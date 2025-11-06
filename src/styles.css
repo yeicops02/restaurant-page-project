@@ -93,6 +93,10 @@ p, h1, h2, h3 {
     margin: 1rem;
     border-radius: 2rem;
     line-height: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     
 }
 
@@ -138,7 +142,7 @@ p, h1, h2, h3 {
 /*Sección Contacto*/
 .container__card {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
 }
 .container__titulo {
     font-size: 5rem;
